@@ -1,0 +1,15 @@
+# Jekyll configuration for GitHub Pages
+title: Growth Mindset Learning LLC
+description: Transform your thinking, accelerate your learning, and achieve your goals with evidence-based growth mindset strategies.
+email: growthmindsetlearning@outlook.com
+
+# Build settings
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - README.md
+  - .gitignore
+  - .github
